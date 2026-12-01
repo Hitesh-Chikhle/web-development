@@ -1,0 +1,40 @@
+* {
+    /* background-color: rgb(30, 30, 131); */
+    /* margin: 0%; */
+
+}
+body{
+    background-color: rgb(30,30,131);
+}
+h1 {
+    font-size: 90px;
+    font-family: monospace;
+    margin: 30px;
+    padding: 2px;
+    color: rgb(141, 233, 202);
+    border: 2px solid bisque;
+    padding-left: 25px;
+    text-shadow: 5px 3px 4px rgb(14, 22, 18);
+}
+
+p {
+    color: rgb(234, 245, 89);
+    margin: 30px;
+    padding: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    
+}
+
+ol {
+    margin: 30px;
+    font-family: monospace;
+    color: chartreuse;
+    font-style: normal;
+    font-size: 16px;
+}
+
+.parameter-group{
+    margin: 20px;
+}
+

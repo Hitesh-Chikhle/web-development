@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding : 0px;
+}
+
+body{
+    background-color: grey;
+}
+
+.container{
+    display: grid;
+    height: 640px;
+    width: 640px;
+    grid-template-rows: repeat(8,1fr);
+    grid-template-columns: repeat(8, 1fr);
+    margin: 300px;
+    /* padding: 200px; */
+
+}
+
+.white{
+    height: 80px;
+    width: 80px;
+    background-color: white;
+
+}
+.black{
+    height: 80px;
+    width: 80px;
+    background-color: black;
+}
