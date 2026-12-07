@@ -1,0 +1,38 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #01ff12;
+    font-size: 35px;
+}
+
+.container{
+    background-color: rgb(1, 69, 59);
+    border: 5px solid #003d0d;
+    height: 50px;
+    width: 100vw;
+    margin-top: 30px;
+    padding-bottom: 30px;
+    box-shadow: 0px 0px 10px 3px rgb(2, 82, 25) ;
+    overflow: hidden;
+}
+
+h1{
+    
+    animation-name: moving;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    white-space: nowrap;
+
+}
+
+@keyframes moving{
+    from{
+        margin-left: -100%;
+    }
+    to{
+        margin-left: 100%;
+    }
+}
+
+
+

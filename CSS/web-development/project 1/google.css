@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+  background-color:rgba(0,0,0,0.87);
+  font-family: sans-serif;
+  color: white;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    padding: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 3px;
+    /* font-weight: -100; */
+    
+}
+
+header .nav-start{
+    display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    left: 30px;
+    
+}
+header .nav-start p{
+   padding: 5px;
+   margin: 0px 5px;
+   
+}
+
+header .nav-end{
+    display: flex;
+    position: absolute;
+    right: 30px;
+}
+
+header .nav-end p{
+   padding: 5px;
+   margin: 0px 5px;
+}
+
+header .nav-end span{
+    padding-left: 3px;
+    padding-top: 2px;
+}
+
+
+header .nav-start p:hover{
+    text-decoration: underline solid white;
+    cursor: pointer;
+   
+}
+header .nav-end p:hover{
+    text-decoration: underline solid white;
+    cursor: pointer;
+}
+
+.container{
+    /* display: flex;
+    flex-direction: column;
+    height: 100%vh;
+    width: 100%vw;
+    justify-content: center;
+    align-items: center;
+    margin: 20%; */
+
+
+    
+    
+    min-height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.roboto{
+
+    font-family: 'Product Sans', sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    letter-spacing: -4px;
+
+    
+}
+
+.search-bar {
+    width: 550px;
+    height: 48px;
+    border: 1px solid #5f6368;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 15px;
+    gap: 12px;
+
+    background-color: #303134;
+    margin-top: 30px;
+}
+
+.search-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

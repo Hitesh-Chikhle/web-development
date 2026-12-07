@@ -1,0 +1,142 @@
+*{
+    margin: 0px;
+    padding : 0px;
+}
+
+body{
+    background-color: black;
+    box-sizing: border-box;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: grey;
+    height: 1000px;
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.sun{
+    background-color: yellow;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    position: relative;
+
+}
+
+.mercury{
+    height: 30px;
+    width: 30px;
+    background-color: brown;
+    border-radius: 50%;
+    animation-name: moving;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+@keyframes moving {
+
+    from{
+        transform: rotate(0deg) translateX(100px) rotate(0deg);
+        
+    }
+    
+    to{
+        transform: rotate(360deg) translate(100px) rotate(-360);
+    }
+}
+
+.venus{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(255, 24, 24);
+    border-radius: 50%;
+    animation-name: moving2;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+@keyframes moving2 {
+
+    from{
+        transform: rotate(0deg) translateX(200px) rotate(0deg);
+        
+    }
+    
+    to{
+        transform: rotate(360deg) translate(200px)rotate(-360);
+    }
+}
+.earth{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(112, 169, 240);
+    border-radius: 50%;
+    animation-name: moving3;
+    animation-duration: 12s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+@keyframes moving3 {
+
+    from{
+        transform: rotate(0deg) translateX(300px) rotate(0deg);
+        
+    }
+    
+    to{
+        transform: rotate(360deg) translate(300px)rotate(-360);
+    }
+}
+.mars{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(186, 56, 0);
+    border-radius: 50%;
+    animation-name: moving4;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+@keyframes moving4 {
+
+    from{
+        transform: rotate(0deg) translateX(400px) rotate(0deg);
+        
+    }
+    
+    to{
+        transform: rotate(360deg) translate(400px) rotate(-360);
+    }
+}
